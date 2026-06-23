@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conexão Campo e Cidade | Agrinho</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <meta name="description" content="Descubra como o campo e a cidade estão conectados e transformam vidas todos os dias.">
+</head>
+
+<body>
+
+  <!-- LOADING -->
+  <div id="loading-screen" aria-hidden="true">
+    <div class="loader"></div>
+  </div>
+
+  <!-- CABEÇALHO -->
+  <header class="header" role="banner">
+    <nav class="navbar" aria-label="Menu principal">
+
+      <h1 class="logo">🌱 Campo & Cidade</h1>
+
+      <ul class="nav-links">
+        <li><a href="#problema">Problema</a></li>
+        <li><a href="#solucao">Solução</a></li>
+        <li><a href="#conexao">Conexão</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+      </ul>
+
+      <div class="accessibility-controls">
+        <button id="contrastBtn" aria-label="Ativar alto contraste">
+          Contraste
+        </button>
+
+        <button id="fontIncrease" aria-label="Aumentar fonte">
+          A+
+        </button>
+
+        <button id="fontDecrease" aria-label="Diminuir fonte">
+          A-
+        </button>
+      </div>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section
+      class="hero reveal"
+      id="hero"
+      aria-labelledby="hero-title"
+    >
+      <div class="hero-content">
+
+        <h2 id="hero-title">
+          A força do campo alimenta a cidade.
+        </h2>
+
+        <p>
+          Todos os dias milhares de pessoas trabalham para produzir
+          alimentos, preservar recursos naturais e fortalecer a economia.
+          Quando campo e cidade caminham juntos, todos prosperam.
+        </p>
+
+        <a href="#conexao" class="btn-primary">
+          Conheça essa conexão
+        </a>
+
+      </div>
+    </section>
+
+    <!-- PROBLEMA -->
+    <section
+      id="problema"
+      class="section reveal"
+      aria-labelledby="problema-title"
+    >
+      <h2 id="problema-title">O Problema</h2>
+
+      <div id="problemaCards" class="cards-grid"></div>
+    </section>
+
+    <!-- SOLUÇÃO -->
+    <section
+      id="solucao"
+      class="section reveal"
+      aria-labelledby="solucao-title"
+    >
+      <h2 id="solucao-title">A Solução</h2>
+
+      <div id="solucaoCards" class="cards-grid"></div>
+    </section>
+
+    <!-- CONEXÃO -->
+    <section
+      id="conexao"
+      class="section reveal"
+      aria-labelledby="conexao-title"
+    >
+
+      <h2 id="conexao-title">
+        Conexão Campo-Cidade
+      </h2>
+
+      <div class="tabs-container">
+
+        <div class="tabs">
+          <button class="tab-btn active" data-tab="aba1">
+            Alimentação
+          </button>
+
+          <button class="tab-btn" data-tab="aba2">
+            Tecnologia
+          </button>
+
+          <button class="tab-btn" data-tab="aba3">
+            Sustentabilidade
+          </button>
+        </div>
+
+        <div class="tab-content">
+
+          <div class="tab-panel active" id="aba1">
+            O campo produz os alimentos que chegam às mesas das cidades.
+          </div>
+
+          <div class="tab-panel" id="aba2">
+            Inovações tecnológicas aumentam a produtividade e reduzem impactos ambientais.
+          </div>
+
+          <div class="tab-panel" id="aba3">
+            A preservação ambiental beneficia toda a sociedade.
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- GALERIA -->
+    <section
+      id="galeria"
+      class="section reveal"
+      aria-labelledby="galeria-title"
+    >
+
+      <h2 id="galeria-title">Galeria</h2>
+
+      <div class="carousel-container">
+
+        <button class="carousel-btn" id="prevBtn" aria-label="Imagem anterior">
+          ❮
+        </button>
+
+        <div id="galleryContainer" class="gallery"></div>
+
+        <button class="carousel-btn" id="nextBtn" aria-label="Próxima imagem">
+          ❯
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- DADOS -->
+    <section
+      id="dados"
+      class="section reveal"
+      aria-labelledby="dados-title"
+    >
+
+      <h2 id="dados-title">Dados e Curiosidades</h2>
+
+      <div id="dadosContainer" class="cards-grid"></div>
+
+    </section>
+
+    <!-- DEPOIMENTO -->
+    <section
+      id="depoimento"
+      class="section testimonial reveal"
+      aria-labelledby="depoimento-title"
+    >
+
+      <h2 id="depoimento-title">Depoimento</h2>
+
+      <blockquote>
+        "Quando entendemos a importância do campo, valorizamos
+        cada alimento, cada produtor e cada oportunidade de construir
+        um futuro melhor para todos."
+      </blockquote>
+
+      <cite>— Projeto Educacional Agrinho</cite>
+
+    </section>
+
+    <!-- FAQ ACORDEÃO -->
+    <section class="section reveal">
+
+      <h2>Perguntas Frequentes</h2>
+
+      <div class="accordion">
+
+        <button class="accordion-header">
+          Por que o campo é importante para a cidade?
+        </button>
+
+        <div class="accordion-content">
+          <p>
+            Porque fornece alimentos, matérias-primas e recursos essenciais.
+          </p>
+        </div>
+
+        <button class="accordion-header">
+          Como a tecnologia ajuda o campo?
+        </button>
+
+        <div class="accordion-content">
+          <p>
+            Ela aumenta a produtividade e melhora a sustentabilidade.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CTA -->
+    <section
+      id="cta"
+      class="cta reveal"
+      aria-labelledby="cta-title"
+    >
+
+      <h2 id="cta-title">
+        Faça parte dessa transformação
+      </h2>
+
+      <p>
+        Valorize os produtores rurais, apoie iniciativas sustentáveis
+        e compartilhe conhecimento.
+      </p>
+
+      <button class="btn-primary click-effect">
+        Quero Contribuir
+      </button>
+
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer" role="contentinfo">
+    <p>
+      © 2026 - Projeto Educativo Campo & Cidade | Inspirado no Agrinho
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

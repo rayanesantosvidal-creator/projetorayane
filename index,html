@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho: Conexão Campo-Cidade & Sustentabilidade</title>
+    <meta name="description" content="Descubra como o equilíbrio entre a produção agrícola e a preservação ambiental constrói um futuro sustentável unindo o campo e a cidade.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="accessibility-bar" role="complementary" aria-label="Controles de Acessibilidade">
+        <button id="btn-contrast" aria-label="Alternar Alto Contraste">🌓 Alto Contraste</button>
+        <button id="btn-font-increase" aria-label="Aumentar Tamanho do Texto">A+</button>
+        <button id="btn-font-decrease" aria-label="Diminuir Tamanho do Texto">A-</button>
+    </div>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo" aria-label="Agrinho Home">Agrinho<span>.</span></a>
+            <nav class="main-nav" aria-label="Navegação Principal">
+                <ul>
+                    <li><a href="#problema">O Desafio</a></li>
+                    <li><a href="#solucao">Sustentabilidade</a></li>
+                    <li><a href="#conexao">Campo & Cidade</a></li>
+                    <li><a href="#dados">Impacto</a></li>
+                    <li><a href="#depoimentos">Vozes</a></li>
+                </ul>
+            </nav>
+            <a href="#cta" class="btn btn-primary nav-cta">Fazer Parte</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section" aria-labelledby="hero-title">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-tag">Educação e Futuro</span>
+                    <h1 id="hero-title">Agro Forte, Futuro Sustentável: O Equilíbrio que Alimenta o Mundo</h1>
+                    <p>A terra que produz o nosso alimento é a mesma que protege a nossa biodiversidade. Descubra como a conexão entre o campo e a cidade transforma vidas e garante o amanhã.</p>
+                    <div class="hero-actions">
+                        <a href="#conexao" class="btn btn-primary">Conheça a Conexão</a>
+                        <a href="#solucao" class="btn btn-secondary">Nossas Soluções</a>
+                    </div>
+                </div>
+                <div class="hero-image-placeholder" aria-hidden="true">
+                    <div class="image-inner">🌾🤝🏙️</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="problema" class="section-padding reveal" aria-labelledby="prob-title">
+            <div class="container-small text-center">
+                <span class="section-subtitle">O Grande Desafio</span>
+                <h2 id="prob-title">Por que precisamos falar sobre equilíbrio?</h2>
+                <p class="section-lead">A distância física entre as plantações e os centros urbanos criou uma barreira invisível. Muitas vezes consumimos sem entender o esforço do produtor ou o impacto ambiental envolvido. O desafio atual não é apenas produzir mais, mas produzir com consciência.</p>
+            </div>
+        </section>
+
+        <section id="solucao" class="section-padding bg-light reveal" aria-labelledby="sol-title">
+            <div class="container">
+                <div class="text-center">
+                    <span class="section-subtitle">Tecnologia e Natureza</span>
+                    <h2 id="sol-title">Pilares do Futuro Sustentável</h2>
+                </div>
+                <div id="grid-solucoes" class="grid-3-col m-top-lg"></div>
+            </div>
+        </section>
+
+        <section id="conexao" class="section-padding reveal" aria-labelledby="conexao-title">
+            <div class="container">
+                <div class="grid-2-col">
+                    <div>
+                        <span class="section-subtitle">Relação Vital</span>
+                        <h2 id="conexao-title">Como o Campo e a Cidade se Abraçam</h2>
+                        <p class="m-bottom-md">O projeto Agrinho ensina que essa relação vai muito além das prateleiras dos supermercados. É uma troca contínua de saberes, tecnologias, cultura e responsabilidade social.</p>
+                        
+                        <div class="tab-wrapper">
+                            <div class="tab-buttons" role="tablist" aria-label="Tópicos de Conexão">
+                                <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="panel-1" id="tab-1">Alimentação</button>
+                                <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-2" id="tab-2" tabindex="-1">Tecnologia</button>
+                                <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-3" id="tab-3" tabindex="-1">Oxigênio</button>
+                            </div>
+                            <div class="tab-panels">
+                                <div class="tab-panel active" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+                                    <p>Mais de 70% dos alimentos que chegam às mesas brasileiras vêm da agricultura familiar. O cuidado de quem planta gera a energia de quem estuda e trabalha na cidade.</p>
+                                </div>
+                                <div class="tab-panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+                                    <p>Os softwares, drones e satélites desenvolvidos nas startups urbanas otimizam a irrigação e reduzem o uso de defensivos químicos no campo.</p>
+                                </div>
+                                <div class="tab-panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+                                    <p>As florestas preservadas pelos produtores rurais regulam o clima regional e garantem a água que abastece as grandes metrópoles.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="connection-visual" aria-hidden="true">
+                        <div class="visual-box">🌱 + ⚙️ + 🏢</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="section-padding bg-light reveal" aria-labelledby="galeria-title">
+            <div class="container">
+                <div class="text-center">
+                    <span class="section-subtitle">Registros Práticos</span>
+                    <h2 id="galeria-title">O Agrinho em Ação</h2>
+                </div>
+                <div id="galeria-container" class="grid-3-col m-top-lg"></div>
+            </div>
+        </section>
+
+        <section id="dados" class="section-padding bg-dark text-light reveal" aria-labelledby="dados-title">
+            <div class="container">
+                <div class="text-center">
+                    <span class="section-subtitle text-green">Dados Reais</span>
+                    <h2 id="dados-title">O Impacto da Consciência Agrícola</h2>
+                </div>
+                <div id="dados-container" class="grid-3-col m-top-lg text-center"></div>
+            </div>
+        </section>
+
+        <section id="depoimentos" class="section-padding reveal" aria-labelledby="dep-title">
+            <div class="container-small">
+                <div class="text-center">
+                    <span class="section-subtitle">Vozes da Mudança</span>
+                    <h2 id="dep-title">Quem vive, transforma</h2>
+                </div>
+                
+                <div class="carousel-container m-top-lg">
+                    <div id="carousel-track" class="carousel-track" aria-live="polite">
+                        </div>
+                    <div class="carousel-controls">
+                        <button id="carousel-prev" class="carousel-nav-btn" aria-label="Depoimento Anterior">❮</button>
+                        <button id="carousel-next" class="carousel-nav-btn" aria-label="Próximo Depoimento">❯</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cta" class="section-padding bg-green text-light text-center reveal" aria-labelledby="cta-title">
+            <div class="container-small">
+                <h2 id="cta-title">Vamos semear o futuro juntos?</h2>
+                <p class="m-bottom-md">Seja você professor, estudante, produtor rural ou cidadão urbano: a construção de um ecossistema equilibrado começa nas pequenas escolhas diárias.</p>
+                <form id="cta-form" class="cta-form" novalidate>
+                    <label for="cta-email" class="sr-only">Seu melhor e-mail</label>
+                    <input type="email" id="cta-email" placeholder="Digite seu melhor e-mail para receber materiais pedagógicos" required aria-required="true">
+                    <button type="submit" class="btn btn-dark">Quero Receber Materiais</button>
+                </form>
+                <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Agrinho.</h3>
+                <p>Educação que conecta o campo e a cidade para um mundo mais humano e sustentável.</p>
+            </div>
+            <div>
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#problema">O Desafio</a></li>
+                    <li><a href="#solucao">Sustentabilidade</a></li>
+                    <li><a href="#conexao">Campo & Cidade</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contato & Direitos</h4>
+                <p>&copy; 2026 Programa Agrinho. Desenvolvido com foco em impacto social e acessibilidade digital.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
